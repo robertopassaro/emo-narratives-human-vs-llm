@@ -1,37 +1,43 @@
 # macOS / IDE
 .DS_Store
-.vscode/
 .idea/
+.vscode/
 .ipynb_checkpoints/
 
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
-.env
-venv/
+
+# Virtual environments
 .venv/
 env/
 
-# Raw data (not versioned)
+# Local helper files
+directory_structure.txt
+.empty
+
+# Raw data (too large / local only)
 data/
 
-# Results – ignore heavy outputs
+# Results – ignore heavy & auto-generated artifacts
 results/**/plots/
+results/**/z-plots/
+results/**/z-score-means/
 results/**/raw_distribution/
 results/**/sampling_means/
-results/**/semantic_frames_out/
-results/**/analysis/
-results/**/human/
-results/**/gpt/
-results/**/1000_stories.csv
-results/**/*.graphml
+results/semantic_frames_out/
+results/exp2/gpt/
+results/exp2/human/
+results/exp2/1000_stories.csv
+results/exp2/*.graphml
+results/exp2/null_draws.csv
 
-# Keep concise summary CSVs
-!results/**/summary/*.csv
-!results/**/observed_metrics.csv
-!results/**/stats_min.csv
-!results/**/mean_z.csv
-!results/**/distribution_stats_holm.csv
-!results/**/per_story_z-scores.csv
-!results/**/per_story_emotions.csv
+# ✅ Keep small, important summaries
+!results/exp1/per_story_z-scores.csv
+!results/exp1/analysis/summary/mean_z.csv
+!results/extra/per_story_emotions.csv
+!results/extra/analysis/*.csv
+!results/exp2/observed_metrics.csv
+!results/exp2/stats_min.csv
+!results/exp2/summary/distribution_stats_holm.csv
