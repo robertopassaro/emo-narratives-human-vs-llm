@@ -1,43 +1,29 @@
-# macOS / IDE
+# --- OS & editor ---
 .DS_Store
+**/.DS_Store
 .idea/
 .vscode/
-.ipynb_checkpoints/
 
-# Python
+# --- Python ---
 __pycache__/
 *.py[cod]
 *.egg-info/
+*.egg
+*.pyd
+*.so
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
 
-# Virtual environments
+# --- Virtual envs ---
 .venv/
 env/
 
-# Local helper files
-directory_structure.txt
-.empty
+# --- Notebooks ---
+.ipynb_checkpoints/
 
-# Raw data (too large / local only)
+# --- Inputs: keep raw data out of Git ---
 data/
 
-# Results – ignore heavy & auto-generated artifacts
-results/**/plots/
-results/**/z-plots/
-results/**/z-score-means/
-results/**/raw_distribution/
-results/**/sampling_means/
-results/semantic_frames_out/
-results/exp2/gpt/
-results/exp2/human/
-results/exp2/1000_stories.csv
-results/exp2/*.graphml
-results/exp2/null_draws.csv
-
-# ✅ Keep small, important summaries
-!results/exp1/per_story_z-scores.csv
-!results/exp1/analysis/summary/mean_z.csv
-!results/extra/per_story_emotions.csv
-!results/extra/analysis/*.csv
-!results/exp2/observed_metrics.csv
-!results/exp2/stats_min.csv
-!results/exp2/summary/distribution_stats_holm.csv
+# --- Misc ---
+directory_structure.txt
